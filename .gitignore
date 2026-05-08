@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Training logs and checkpoints
+logs/
+outputs/
+.pretrained_checkpoints/
+
+# Isaac Sim / Omniverse
+_isaac_sim/
+*.usd
+*.usda
+*.usdc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Exported models (large binaries)
+exported/
+*.pt
+*.onnx
